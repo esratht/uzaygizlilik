@@ -1,0 +1,93 @@
+GİZLİLİK POLİTİKASI VE KVKK AYDINLATMA METNİ
+
+Uzay Yürüyüşü: The Stars TR · Yürürlük tarihi: 16 Aralık 2026
+
+Uzay Yürüyüşü: The Stars TR, internet bağlantısı olmadan çalışan bir 3D uzay snowboard oyunudur. Senin hakkında hiçbir kişisel veri toplamaz, saklamaz, işlemez ya da kimseyle paylaşmaz. Oyundaki skorların ve ayarların yalnızca kendi telefonunda kalır.
+
+1. Veri sorumlusu
+
+Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun (KVKK) 10. maddesi kapsamında bilgilendirme amacıyla hazırlanmıştır.
+
+Uygulamanın geliştiricisi: Esra Tahtalı
+
+Adres: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye
+
+İletişim: massalverse@gmail.com
+
+Uzay Yürüyüşü hiçbir kişisel veriyi kendi sunucularına ya da başka bir yere aktarmadığı için geliştirici, oyundaki bilgilerine erişemez ve bu bilgiler bakımından bir veri işleme faaliyeti yürütmez.
+
+2. Oyunda neler saklanır ve nerede durur?
+
+Aşağıdaki küçük bilgiler yalnızca telefonunun içindeki uygulama depolama alanında saklanır:
+
+• Her oyun modu için en yüksek skorun
+
+• Müzik ve ses efekti tercihlerin
+
+• Seçtiğin astronot rengi (pembe ya da mavi)
+
+• Arayüz dili tercihin (Türkçe ya da İngilizce)
+
+Bu bilgiler:
+
+• internet üzerinden hiçbir yere gönderilmez,
+
+• geliştiriciye ya da üçüncü kişilere ulaşmaz,
+
+• hiçbir hesapla ilişkilendirilmez, çünkü oyunda hesap yoktur.
+
+iPhone’da iCloud yedeklemesi açıksa, uygulama verileri telefonun iCloud’a aldığı cihaz yedeğine dahil olabilir. Bu yedek Apple ile senin aranda kalır; geliştiriciye ulaşmaz.
+
+Arayüz dili ilk açılışta telefonunun dil ayarına bakılarak telefonun içinde seçilir. Bu bilgi hiçbir yere gönderilmez; menüdeki “TR | EN” düğmesiyle dili istediğin zaman değiştirebilirsin.
+
+3. Toplamadığımız şeyler
+
+• Ad, e-posta, telefon numarası ya da başka bir kimlik bilgisi
+
+• Konum bilgisi
+
+• Rehber, fotoğraf, kamera ya da mikrofon verisi
+
+• Cihaz kimliği, reklam kimliği ya da IP adresi
+
+• Kullanım istatistikleri, çökme raporları ya da analiz verisi
+
+Oyunda reklam, analiz aracı, takip kodu ya da üçüncü taraf yazılım geliştirme kiti (SDK) bulunmaz. Yazı tipleri ve gezegen görüntüleri dahil tüm dosyalar uygulamanın içindedir; oyun çalışırken internete bağlanmaz. Tek istisna, menüdeki “Gizlilik → Tam Politika” düğmesidir: bu düğme yalnızca bu sayfayı Safari’de açar.
+
+4. İzinler
+
+Oyun kamera, mikrofon, konum, rehber, fotoğraf, bildirim ya da takip (App Tracking Transparency) izni istemez. Oyun motorunun ses kütüphanesi teknik olarak mikrofon arayüzlerini içerdiği için uygulama dosyasında Apple’ın zorunlu tuttuğu bir açıklama metni bulunur; ancak oyun mikrofonu hiçbir zaman açmaz ve hiçbir ses kaydetmez.
+
+5. Satın alma
+
+Oyunda uygulama içi satın alma, abonelik ya da reklam yoktur. Oyunu App Store’dan indirme veya satın alma işlemini Apple yürütür; kart bilgilerin geliştiriciye ulaşmaz. Apple, satış raporlarında geliştiriciyle ülke gibi sınırlı bilgiler paylaşabilir. Bu bilgiler yalnızca muhasebe ve yasal yükümlülükler için kullanılır, pazarlama amacıyla kullanılmaz. Bu süreçte Apple’ın kendi gizlilik politikası geçerlidir.
+
+6. Verilerini silmek
+
+Tüm verilerin senin kontrolündedir. Oyunu telefonundan kaldırdığında skorların ve ayarların da kalıcı olarak silinir. Geliştiricinin elinde senin verilerinin bir kopyası olmadığı için silinen veriler geri getirilemez.
+
+7. KVKK kapsamındaki hakların
+
+KVKK’nın 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zarara uğraman hâlinde zararın giderilmesini talep etme haklarına sahipsin.
+
+Uzay Yürüyüşü kişisel veri işlemediği için bu sorulara cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Yine de her türlü soru ve başvurun için massalverse@gmail.com adresine yazabilirsin. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.
+
+8. Yurt dışına aktarım
+
+Geliştirici tarafından yurt içine ya da yurt dışına herhangi bir kişisel veri aktarımı yapılmaz.
+
+Görseller hakkında
+
+Gökyüzündeki gezegen ve yıldız görüntüleri NASA’nın kamu malı (public domain) arşivinden alınmış ve uygulamanın içine gömülmüştür: NASA / JPL-Caltech / Space Science Institute / USGS ve NASA Goddard Scientific Visualization Studio. Oyun NASA’ya ya da başka bir sunucuya bağlanmaz. NASA bu oyunu desteklemez veya onaylamaz.
+
+9. Çocuklar
+
+Uzay Yürüyüşü her yaştan oyuncu için uygundur. Oyun hiç kimseden, çocuklar dahil, kişisel veri toplamaz.
+
+10. Değişiklikler
+
+Oyun ileride veri toplayan bir özellik kazanırsa, bu metin özellik yayınlanmadan önce güncellenir ve oyun içinde açıkça bildirilir. Güncel metin her zaman bu sayfada yer alır.
+
+Destek
+
+Hata bildirimi, öneri ve sorular için: massalverse@gmail.com. Ses gelmiyorsa ana menüdeki “Müzik” ve “Efekt” düğmelerini ve telefonun sessiz modunu kontrol et. Oyun İngilizce açıldıysa menünün sağ üstündeki “TR | EN” düğmesine dokun.

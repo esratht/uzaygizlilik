@@ -1,0 +1,83 @@
+PRIVACY POLICY
+
+Uzay Yürüyüşü: The Stars TR · Effective date: December 16, 2026
+
+Uzay Yürüyüşü: The Stars TR is a 3D space snowboarding game that works without an internet connection. It does not collect, store, process or share any personal data about you. Your scores and settings stay on your own phone.
+
+1. Who we are
+
+Developer: Esra Tahtalı
+
+Address: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye
+
+Contact: massalverse@gmail.com
+
+This notice is also provided under Turkish Personal Data Protection Law No. 6698 (KVKK). Because the game sends no data to us or anyone else, the developer cannot access any information from the game.
+
+2. What the game stores and where
+
+The following small pieces of information are stored only in the app’s storage on your phone:
+
+• Your best score for each game mode
+
+• Your music and sound effect preferences
+
+• Your astronaut colour (pink or blue)
+
+• Your interface language (Turkish or English)
+
+They are never sent over the internet, never reach the developer or third parties, and are not linked to any account (the game has no accounts).
+
+On iPhone, if iCloud Backup is on, app data may be included in your device backup. That backup stays between you and Apple and never reaches the developer.
+
+On first launch the interface language is chosen on your phone from your phone’s language setting. Nothing is sent anywhere, and you can switch at any time with the “TR | EN” button in the menu.
+
+3. What we do not collect
+
+• Name, email, phone number or any other identifier
+
+• Location
+
+• Contacts, photos, camera or microphone data
+
+• Device ID, advertising ID or IP address
+
+• Usage statistics, crash reports or analytics
+
+The game contains no ads, analytics, trackers or third-party SDKs. All files, including fonts and planet images, are bundled in the app; it does not connect to the internet while running. The only exception is the “Privacy → Full Policy” button in the menu, which simply opens this page in Safari.
+
+4. Permissions
+
+The game does not request camera, microphone, location, contacts, photos, notifications or tracking (App Tracking Transparency) permission. The game engine’s audio library links microphone APIs, so a usage description required by Apple is present in the app, but the game never opens the microphone and never records any sound.
+
+5. Purchase
+
+There are no in-app purchases, subscriptions or ads. Downloading or buying the game on the App Store is handled by Apple, and your card details never reach the developer. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. Apple’s own privacy policy applies.
+
+6. Deleting your data
+
+All your data is under your control. Uninstalling the game permanently deletes your scores and settings. The developer holds no copy of your data, so deleted data cannot be recovered.
+
+7. Your rights
+
+Under KVKK Article 11 and similar laws such as the GDPR, you have the right to ask whether your personal data is processed, to request access, correction or deletion, and to object. Since the game processes no personal data, our answer is: your data is not processed or shared. You can still contact us at massalverse@gmail.com; we reply free of charge within 30 days.
+
+8. International transfers
+
+The developer does not transfer any personal data within or outside Turkey.
+
+About the images
+
+Planet and star images in the sky come from NASA’s public-domain archive and are bundled in the app: NASA / JPL-Caltech / Space Science Institute / USGS and NASA Goddard Scientific Visualization Studio. The game never connects to NASA or any other server. NASA does not endorse this game.
+
+9. Children
+
+Uzay Yürüyüşü is suitable for players of all ages. The game collects no personal data from anyone, including children.
+
+10. Changes
+
+If a future version adds any feature that collects data, this policy will be updated before that feature ships and the change will be clearly shown in the game. The current version is always on this page.
+
+Support
+
+For bug reports, suggestions and questions: massalverse@gmail.com. No sound? Check the “Music” and “Sound” buttons in the main menu and your phone’s silent switch. Wrong language? Tap “TR | EN” at the top right of the menu.
