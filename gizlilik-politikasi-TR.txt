@@ -1,8 +1,8 @@
 GİZLİLİK POLİTİKASI VE KVKK AYDINLATMA METNİ
 
-Uzay Yürüyüşü: The Stars TR · Yürürlük tarihi: 16 Aralık 2026
+Uzay Macerası · Yürürlük tarihi: 16 Aralık 2026
 
-Uzay Yürüyüşü: The Stars TR, ücretsiz indirilen ve internet bağlantısı olmadan çalışan bir 3D uzay snowboard oyunudur. Senin hakkında hiçbir kişisel veri toplamaz, saklamaz, işlemez ya da kimseyle paylaşmaz. Oyundaki skorların ve ayarların yalnızca kendi telefonunda kalır.
+Uzay Macerası, ücretsiz indirilen ve internet bağlantısı olmadan çalışan bir 3D uzay snowboard oyunudur. Senin hakkında hiçbir kişisel veri toplamaz, saklamaz, işlemez ya da kimseyle paylaşmaz. Oyundaki skorların ve ayarların yalnızca kendi telefonunda kalır.
 
 1. Veri sorumlusu
 
@@ -14,7 +14,7 @@ Adres: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye
 
 İletişim: massalverse@gmail.com
 
-Uzay Yürüyüşü hiçbir kişisel veriyi kendi sunucularına ya da başka bir yere aktarmadığı için geliştirici, oyundaki bilgilerine erişemez ve bu bilgiler bakımından bir veri işleme faaliyeti yürütmez.
+Uzay Macerası hiçbir kişisel veriyi kendi sunucularına ya da başka bir yere aktarmadığı için geliştirici, oyundaki bilgilerine erişemez ve bu bilgiler bakımından bir veri işleme faaliyeti yürütmez.
 
 2. Oyunda neler saklanır ve nerede durur?
 
@@ -72,7 +72,7 @@ Tüm verilerin senin kontrolündedir. Oyunu telefonundan kaldırdığında skorl
 
 KVKK’nın 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zarara uğraman hâlinde zararın giderilmesini talep etme haklarına sahipsin.
 
-Uzay Yürüyüşü kişisel veri işlemediği için bu sorulara cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Yine de her türlü soru ve başvurun için massalverse@gmail.com adresine yazabilirsin. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.
+Uzay Macerası kişisel veri işlemediği için bu sorulara cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Yine de her türlü soru ve başvurun için massalverse@gmail.com adresine yazabilirsin. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.
 
 8. Yurt dışına aktarım
 
@@ -84,7 +84,7 @@ Gökyüzündeki gezegen ve yıldız görüntüleri NASA’nın kamu malı (publi
 
 9. Çocuklar
 
-Uzay Yürüyüşü her yaştan oyuncu için uygundur. Oyun hiç kimseden, çocuklar dahil, kişisel veri toplamaz. Satın alma ekranı yalnızca oyuncu düğmeye dokunduğunda açılır ve Apple’ın kendi onay adımlarını (Face ID, parola, Aile Paylaşımı “Satın Almayı Sor”) kullanır.
+Uzay Macerası her yaştan oyuncu için uygundur. Oyun hiç kimseden, çocuklar dahil, kişisel veri toplamaz. Satın alma ekranı yalnızca oyuncu düğmeye dokunduğunda açılır ve Apple’ın kendi onay adımlarını (Face ID, parola, Aile Paylaşımı “Satın Almayı Sor”) kullanır.
 
 10. Değişiklikler
 
