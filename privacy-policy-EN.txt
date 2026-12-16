@@ -2,7 +2,7 @@ PRIVACY POLICY
 
 Uzay Yürüyüşü: The Stars TR · Effective date: December 16, 2026
 
-Uzay Yürüyüşü: The Stars TR is a 3D space snowboarding game that works without an internet connection. It does not collect, store, process or share any personal data about you. Your scores and settings stay on your own phone.
+Uzay Yürüyüşü: The Stars TR is a free-to-download 3D space snowboarding game that works without an internet connection. It does not collect, store, process or share any personal data about you. Your scores and settings stay on your own phone.
 
 1. Who we are
 
@@ -26,6 +26,8 @@ The following small pieces of information are stored only in the app’s storage
 
 • Your interface language (Turkish or English)
 
+• Whether you have bought the Full Version (yes/no)
+
 They are never sent over the internet, never reach the developer or third parties, and are not linked to any account (the game has no accounts).
 
 On iPhone, if iCloud Backup is on, app data may be included in your device backup. That backup stays between you and Apple and never reaches the developer.
@@ -44,7 +46,7 @@ On first launch the interface language is chosen on your phone from your phone�
 
 • Usage statistics, crash reports or analytics
 
-The game contains no ads, analytics, trackers or third-party SDKs. All files, including fonts and planet images, are bundled in the app; it does not connect to the internet while running. The only exception is the “Privacy → Full Policy” button in the menu, which simply opens this page in Safari.
+The game contains no ads, analytics, trackers or third-party SDKs. All files, including fonts and planet images, are bundled in the app; the game itself does not connect to the internet while running. Two exceptions: when you buy or restore the Full Version, your iPhone uses its own secure connection to Apple’s App Store; and the “Privacy → Full Policy” button in the menu simply opens this page in Safari.
 
 4. Permissions
 
@@ -52,7 +54,7 @@ The game does not request camera, microphone, location, contacts, photos, notifi
 
 5. Purchase
 
-There are no in-app purchases, subscriptions or ads. Downloading or buying the game on the App Store is handled by Apple, and your card details never reach the developer. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. Apple’s own privacy policy applies.
+The game is free and the Moon world is fully free to play. Mars, Jupiter and Saturn/Atlantis are unlocked with an optional one-time “Full Version” purchase (99 TL). There are no subscriptions or ads. Purchases and restores are handled entirely by Apple; your Apple ID, card and payment details never reach the developer. The game only stores on your device whether the purchase is complete (yes/no); on a new phone or after reinstalling, use “Restore Purchase” to get it back for free. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. Apple’s own privacy policy applies.
 
 6. Deleting your data
 
@@ -72,7 +74,7 @@ Planet and star images in the sky come from NASA’s public-domain archive and a
 
 9. Children
 
-Uzay Yürüyüşü is suitable for players of all ages. The game collects no personal data from anyone, including children.
+Uzay Yürüyüşü is suitable for players of all ages. The game collects no personal data from anyone, including children. The purchase sheet only opens when the player taps the button and uses Apple’s own confirmation steps (Face ID, password, Family Sharing “Ask to Buy”).
 
 10. Changes
 
