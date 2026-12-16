@@ -54,7 +54,7 @@ The game does not request camera, microphone, location, contacts, photos, notifi
 
 5. Purchase
 
-The game is free and the Moon world is fully free to play. Mars, Jupiter and Saturn/Atlantis are unlocked with an optional one-time “Full Version” purchase (99 TL). There are no subscriptions or ads. Purchases and restores are handled entirely by Apple; your Apple ID, card and payment details never reach the developer. The game only stores on your device whether the purchase is complete (yes/no); on a new phone or after reinstalling, use “Restore Purchase” to get it back for free. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. Apple’s own privacy policy applies.
+The game is free and the Moon world is fully free to play. Mars, Jupiter and Saturn/Atlantis are unlocked with an optional one-time “Full Version” purchase. The current price is shown in your currency in the game and on the App Store before you buy. There are no subscriptions or ads. Purchases and restores are handled entirely by Apple; your Apple ID, card and payment details never reach the developer. The game only stores on your device whether the purchase is complete (yes/no); on a new phone or after reinstalling, use “Restore Purchase” to get it back for free. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. Apple’s own privacy policy applies.
 
 6. Deleting your data
 

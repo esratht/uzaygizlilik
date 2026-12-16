@@ -62,7 +62,7 @@ Oyun kamera, mikrofon, konum, rehber, fotoğraf, bildirim ya da takip (App Track
 
 5. Satın alma
 
-Oyun ücretsizdir ve Ay dünyası tamamen ücretsiz oynanır. Mars, Jüpiter ve Satürn/Atlantis dünyaları, isteğe bağlı tek seferlik “Tam Sürüm” satın alımıyla (99 TL) açılır. Abonelik ve reklam yoktur. Satın alma ve geri yükleme işlemlerini tamamen Apple yürütür; Apple Kimliğin, kart ya da ödeme bilgilerin geliştiriciye ulaşmaz. Oyun yalnızca satın almanın tamamlandığı bilgisini (evet/hayır) cihazında saklar; telefon değiştirirsen ya da oyunu yeniden yüklersen “Satın Alımı Geri Yükle” düğmesiyle ücretsiz geri alabilirsin. Apple, satış raporlarında geliştiriciyle ülke gibi sınırlı bilgiler paylaşabilir. Bu bilgiler yalnızca muhasebe ve yasal yükümlülükler için kullanılır, pazarlama amacıyla kullanılmaz. Bu süreçte Apple’ın kendi gizlilik politikası geçerlidir.
+Oyun ücretsizdir ve Ay dünyası tamamen ücretsiz oynanır. Mars, Jüpiter ve Satürn/Atlantis dünyaları, isteğe bağlı tek seferlik “Tam Sürüm” satın alımıyla açılır. Güncel fiyat, satın almadan önce oyunda ve App Store’da senin para biriminle gösterilir. Abonelik ve reklam yoktur. Satın alma ve geri yükleme işlemlerini tamamen Apple yürütür; Apple Kimliğin, kart ya da ödeme bilgilerin geliştiriciye ulaşmaz. Oyun yalnızca satın almanın tamamlandığı bilgisini (evet/hayır) cihazında saklar; telefon değiştirirsen ya da oyunu yeniden yüklersen “Satın Alımı Geri Yükle” düğmesiyle ücretsiz geri alabilirsin. Apple, satış raporlarında geliştiriciyle ülke gibi sınırlı bilgiler paylaşabilir. Bu bilgiler yalnızca muhasebe ve yasal yükümlülükler için kullanılır, pazarlama amacıyla kullanılmaz. Bu süreçte Apple’ın kendi gizlilik politikası geçerlidir.
 
 6. Verilerini silmek
 
